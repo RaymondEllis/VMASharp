@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VMASharp/VMASharp.csproj" />
+  <Project Path="VulkanCube/VulkanCube.csproj" />
+</Solution>
